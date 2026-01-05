@@ -1,0 +1,9 @@
+
+{
+  "srcRepo": "diberry/gh",
+  "targetRepo": "diberry/b",
+  "srcRef": "main",
+  "keepHistory": true,
+  "destSubdir": "",
+  "paths": ["scripts"]
+}
